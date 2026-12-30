@@ -24,6 +24,16 @@ A synthesizer plug-in (VST3) that looks like hot metal, goes deep, and lets an A
 | ![Effects](docs/effects.png) | ![Matrix](docs/matrix.png) |
 |---|---|
 
+## Hear it
+
+Short videos, sound on. Everything you hear in them is Smelter.
+
+| [![One knob goes from calm to "ok stop"](docs/short-anger.jpg)](https://www.youtube.com/shorts/lXJPHUxwmtw) | [![Make it sound like a robot choking on a sandwich](docs/short-robot.jpg)](https://www.youtube.com/shorts/BrhgJpOalpI) | [![This synth is free. So what's the catch?](docs/short-catch.jpg)](https://www.youtube.com/shorts/30JDzWJym78) |
+|---|---|---|
+| A knob called Anger | A robot choking on a sandwich | So what's the catch? |
+
+More on [YouTube](https://www.youtube.com/@smeltersynth).
+
 ## Install
 
 1. Download the zip for your system from the [releases page](https://github.com/smeltersynth/smelter/releases/latest) and unpack it.
