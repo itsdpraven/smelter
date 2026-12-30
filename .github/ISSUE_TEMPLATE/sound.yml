@@ -1,0 +1,38 @@
+name: A sound I made
+description: It can come with the next version of Smelter, with your name on it.
+title: "Sound: "
+labels: ["sound"]
+body:
+  - type: input
+    id: author
+    attributes:
+      label: Your name, as it should stand next to the sound
+    validations:
+      required: true
+  - type: input
+    id: notes
+    attributes:
+      label: What is it good for?
+      placeholder: A soft bell for quiet parts. The first macro makes it older.
+    validations:
+      required: true
+  - type: textarea
+    id: patch
+    attributes:
+      label: The sound
+      description: Save it in Smelter, open the file in Documents/Smelter/Sounds with a text editor, and paste everything here.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: listen
+    attributes:
+      label: Can we hear it somewhere?
+      description: A link to a song or a clip, if you have one.
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Permission
+      options:
+        - label: I made this sound myself. It stays mine, and it may come with Smelter, in free and in paid versions, for people to use in any music, also music they sell.
+          required: true

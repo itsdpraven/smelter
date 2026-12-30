@@ -1,0 +1,31 @@
+SMELTER LICENCE
+
+Copyright (c) 2026 itsdpraven. All rights reserved.
+
+This licence is for the Smelter program from version 0.2.0 on: the plug-in, the
+agent program inside it, its sounds, and the texts and pictures on this page.
+
+You may
+- install and use Smelter on every computer you use yourself
+- use everything you make with it in your own work, also in music you sell,
+  without paying and without naming Smelter
+
+You may not
+- sell, rent or share copies of Smelter, or offer it for download elsewhere.
+  Link to the official page instead
+- sell or give away its sounds as a sound pack or sample library, changed or not
+- take the program apart to copy how it works, except where the law allows it
+
+Sounds you make yourself are yours. You may share and sell them.
+
+Smelter contains parts made by others. Their own licences apply to those parts
+and come with the download in LICENCES.txt.
+
+Smelter comes as it is, without any warranty. As far as the law allows, its
+maker is not liable for damage that comes from using it. Nothing here takes away
+rights the law gives you as a consumer.
+
+VERSIONS 0.1.0 AND 0.1.1
+
+These two versions came out under the MIT licence. It is in their downloads as
+LICENSE.txt and stays valid for them.

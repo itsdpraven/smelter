@@ -1,0 +1,40 @@
+name: Where it runs
+description: Your music program and system, also if everything worked.
+title: "Runs in: "
+labels: ["runs in"]
+body:
+  - type: input
+    id: host
+    attributes:
+      label: Music program and version
+      placeholder: Reaper 7.50
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer
+      placeholder: MacBook Air M2, macOS 15.3
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Smelter version
+      placeholder: 0.1.1
+    validations:
+      required: true
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked?
+      options:
+        - label: It is in the list of plug-ins
+        - label: The window opens
+        - label: It makes sound
+        - label: The computer keyboard still plays notes after a click in the window
+        - label: A saved song sounds the same after opening it again
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything odd?
