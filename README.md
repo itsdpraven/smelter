@@ -2,9 +2,9 @@
 
 A synthesizer plug-in (VST3) that looks like hot metal, goes deep, and lets an AI assistant work on the sound together with you.
 
-**[Download](https://github.com/itsdpraven/smelter/releases/latest)** for Windows and Mac. Version 0.1 is free: no account, no copy protection, no telemetry.
+**[Download](https://github.com/smeltersynth/smelter/releases/latest)** for Windows and Mac. Version 0.1 is free: no account, no copy protection, no telemetry.
 
-> Version 0.1 is young. It is used in Ableton Live 12.4 on Windows 11. The Mac version is built and checked by machines, but nobody has played it in a music program yet. On Linux the window used to crash; that is fixed and checked by machines, but there is no download until somebody has tried it on a real desktop. **[Tell us where it runs](https://github.com/itsdpraven/smelter/issues/new?template=runs.yml)**, that helps most right now.
+> Version 0.1 is young. It is used in Ableton Live 12.4 on Windows 11. The Mac version is built and checked by machines, but nobody has played it in a music program yet. On Linux the window used to crash; that is fixed and checked by machines, but there is no download until somebody has tried it on a real desktop. **[Tell us where it runs](https://github.com/smeltersynth/smelter/issues/new?template=runs.yml)**, that helps most right now.
 
 ![The sound page of Smelter: three oscillators, two filters, envelopes, LFOs, and the output drawn as glowing metal](docs/sound.png)
 
@@ -26,7 +26,7 @@ A synthesizer plug-in (VST3) that looks like hot metal, goes deep, and lets an A
 
 ## Install
 
-1. Download the zip for your system from the [releases page](https://github.com/itsdpraven/smelter/releases/latest) and unpack it.
+1. Download the zip for your system from the [releases page](https://github.com/smeltersynth/smelter/releases/latest) and unpack it.
 2. Copy the whole folder `Smelter.vst3` to your VST3 folder:
 
    | | |
@@ -70,9 +70,9 @@ An assistant cannot hear. `listen` plays the sound where nobody hears it and mea
 
 ## Join in
 
-- **Send a sound.** Paste the file Smelter saved into [a form](https://github.com/itsdpraven/smelter/issues/new?template=sound.yml), and it can come with the next version, with your name on it. No code, no Git.
-- **Tell us [where it runs](https://github.com/itsdpraven/smelter/issues/new?template=runs.yml)**, also if everything worked.
-- **[Say what is wrong or missing](https://github.com/itsdpraven/smelter/issues/new/choose).**
+- **Send a sound.** Paste the file Smelter saved into [a form](https://github.com/smeltersynth/smelter/issues/new?template=sound.yml), and it can come with the next version, with your name on it. No code, no Git.
+- **Tell us [where it runs](https://github.com/smeltersynth/smelter/issues/new?template=runs.yml)**, also if everything worked.
+- **[Say what is wrong or missing](https://github.com/smeltersynth/smelter/issues/new/choose).**
 
 [CONTRIBUTING.md](CONTRIBUTING.md) has the rest.
 
