@@ -2,6 +2,8 @@
 
 A synthesizer plug-in (VST3) that looks like hot metal, goes deep, and lets an AI assistant work on the sound together with you.
 
+https://github.com/user-attachments/assets/be7d8401-1990-43d9-a875-917dac98c4cc
+
 **[Download](https://github.com/smeltersynth/smelter/releases/latest)** for Windows and Mac. Version 0.1 is free: no account, no copy protection, no telemetry.
 
 > Version 0.1 is young. It is used in Ableton Live 12.4 on Windows 11. The Mac version is built and checked by machines, but nobody has played it in a music program yet. On Linux the window used to crash; that is fixed and checked by machines, but there is no download until somebody has tried it on a real desktop. **[Tell us where it runs](https://github.com/smeltersynth/smelter/issues/new?template=runs.yml)**, that helps most right now.
