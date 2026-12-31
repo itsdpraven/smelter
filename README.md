@@ -1,25 +1,28 @@
 # Smelter
 
-A synthesizer plug-in (VST3) that looks like hot metal, goes deep, and lets an AI assistant work on the sound together with you.
+A synthesizer plug-in (VST3 and CLAP) that looks like hot metal, goes deep, and lets an AI assistant work on the sound together with you.
 
 https://github.com/user-attachments/assets/be7d8401-1990-43d9-a875-917dac98c4cc
 
-**[Download](https://github.com/smeltersynth/smelter/releases/latest)** for Windows and Mac. Version 0.1 is free: no account, no copy protection, no telemetry.
+**[Download](https://github.com/smeltersynth/smelter/releases/latest)** for Windows and Mac. Version 0.2 is free: no account, no copy protection, no telemetry.
 
-> Version 0.1 is young. It is used in Ableton Live 12.4 on Windows 11. The Mac version is built and checked by machines, but nobody has played it in a music program yet. On Linux the window used to crash; that is fixed and checked by machines, but there is no download until somebody has tried it on a real desktop. **[Tell us where it runs](https://github.com/smeltersynth/smelter/issues/new?template=runs.yml)**, that helps most right now.
+> Smelter is young. It is used in Ableton Live 12.4 on Windows 11, as VST3. The CLAP version is new and was only checked by machines so far. The Mac version is built and checked by machines, but nobody has played it in a music program yet. On Linux the window used to crash; that is fixed and checked by machines, but there is no download until somebody has tried it on a real desktop. **[Tell us where it runs](https://github.com/smeltersynth/smelter/issues/new?template=runs.yml)**, that helps most right now.
 
 ![The sound page of Smelter: three oscillators, two filters, envelopes, LFOs, and the output drawn as glowing metal](docs/sound.png)
 
 ## What is in it
 
-- **Three oscillators**, each a wavetable (44 built in, or any WAV file), an analogue wave or a cloud of grains from a recording. Two of 19 warps at a time bend each one: sync, fold, FM and ring modulation from its neighbours, hollow, formant and more.
-- **Strike:** a struck object (steel bar, plate, bell, anvil, glass, pipe, wood, spring) for the first milliseconds of a sound. Plus a sub and coloured noise.
-- **Two filters** with 18 types, from clean slopes to ladder, acid, combs, vowels and a steel body. Side by side or one into the other.
-- **Everything can move everything.** Four envelopes, six LFOs you draw by hand, velocity, pressure, eight macros and more: 30 sources. Drag one onto a knob. A coloured ring shows how far it moves and a dot where it is right now.
-- **Nine effects** in any order: drive, a three-band press, EQ, chorus, swirl, frequency shift, delay, reverb and space.
+- **Three oscillators**, each a wavetable (116 built in, or any WAV file), an analogue wave, a cloud of grains from a recording, or a recording **stretched**: taken apart into its tones and held at any moment, on any key, for as long as you like. 20 recordings are built in, your own work too. Two of 26 warps at a time bend each one: sync, fold, FM and ring modulation from its neighbours, hollow, formant and more. Up to 16 unison copies in five spacings, which can play octaves, fifths or a whole chord, each from another place in the wave.
+- **Strike:** a struck object (16 of them: steel bar, plate, bell, anvil, glass, drum skin, marimba, gong, cymbal, string and more) for the first milliseconds of a sound. Plus a sub and coloured noise.
+- **Two filters** with 26 types, from clean slopes to ladders, acid, combs, vowels, screams and a steel body. Side by side or one into the other.
+- **Everything can move everything.** Four envelopes, ten LFOs you draw by hand, velocity, pressure, eight macros and more: 35 sources. Drag one onto a knob. A coloured ring shows how far it moves and a dot where it is right now.
+- **Eleven effects** in any order: hyper (up to eight detuned copies of the whole sound), drive with 14 types, another filter, a three-band press, EQ, chorus, swirl, frequency shift, delay, reverb and space.
+- **Push:** one knob next to the volume that drives everything into a limiter, for loud and dense.
 - **Blackout:** the whole sound dives and is gone, by a button or by itself every few bars. For the hole before a drop.
 - **An arpeggiator and a pattern** of 16 steps with velocity, shift and ties.
-- **45 sounds** to start from, every one with named macros and a line about what it is good for. [Yours can be the next one](CONTRIBUTING.md#send-a-sound).
+- **Every note bends alone** on keyboards that can do that, with its own pressure and timbre (VST3 note expressions and CLAP).
+- **Other tunings:** 15 to choose from, from pure thirds to a gamelan, and any Scala file. The tuning is saved with the sound.
+- **230 sounds** to start from, every one with named macros and a line about what it is good for. [Yours can be the next one](CONTRIBUTING.md#send-a-sound).
 - **The Forge:** relatives of a sound by chance, children of two sounds, and a search that tries thousands of settings to come close to a recording of one note.
 - **Undo for everything**, and a journal that says who changed what and why.
 
@@ -45,6 +48,8 @@ More on [YouTube](https://www.youtube.com/@smeltersynth).
    |---|---|
    | Windows | `C:\Program Files\Common Files\VST3` |
    | Mac | `/Library/Audio/Plug-Ins/VST3` |
+
+   For the CLAP version, copy what is in the folder `CLAP` to `C:\Program Files\Common Files\CLAP` or `/Library/Audio/Plug-Ins/CLAP`.
 
 3. Start your music program and let it look for plug-ins. In Ableton Live: Settings > Plug-Ins, switch on "Use VST3 Plug-In System Folders", then Rescan.
 
